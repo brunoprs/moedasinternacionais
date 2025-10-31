@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cotações de Moedas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💱 Cotações em Tempo Real</h1>
+
+    <div class="select-box">
+      <label for="moeda">Escolha uma moeda:</label>
+      <select id="moeda">
+        <option value="USD-BRL">Dólar (USD/BRL)</option>
+        <option value="EUR-BRL">Euro (EUR/BRL)</option>
+        <option value="BTC-BRL">Bitcoin (BTC/BRL)</option>
+        <option value="GBP-BRL">Libra (GBP/BRL)</option>
+      </select>
+    </div>
+
+    <div class="card">
+      <p><strong>Valor atual:</strong> <span id="valor-atual">--</span></p>
+      <p><strong>Maior valor do dia:</strong> <span id="maior-valor">--</span></p>
+      <p><strong>Menor valor do dia:</strong> <span id="menor-valor">--</span></p>
+      <p class="atualizado-em"><small id="ultima-atualizacao"></small></p>
+    </div>
+
+    <button id="atualizar">🔄 Atualizar Cotação</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
